@@ -1,0 +1,65 @@
+{
+    "activeFile": "",
+    "expandedProjectPaths": [
+    ],
+    "file.lastUsedOpenFilter": "All Files (*)",
+    "fileStates": {
+        "/Users/anthonyrastellini/Desktop/CMPM 120/PlatformImprovement/assets/platformer-level-1.tmj": {
+            "expandedObjectLayers": [
+                3
+            ],
+            "scale": 0.97,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 338.14432989690727,
+                "y": 371.6494845360825
+            }
+        },
+        "/Users/anthonyrastellini/Desktop/CMPM 120/PlatformImprovement/assets/platformer-level-1.tmj#kenny_tilemap_packed": {
+            "scaleInDock": 1
+        },
+        "/Users/anthonyrastellini/Desktop/CMPM 120/StarterPlatformer/assets/platformer-level-1.tmj": {
+            "scale": 1.04,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 402.40384615384613,
+                "y": 307.21153846153845
+            }
+        },
+        "/Users/anthonyrastellini/Desktop/CMPM 120/StarterPlatformer/assets/platformer-level-1.tmj#kenny_tilemap_packed": {
+            "scaleInDock": 1
+        },
+        "platformer-level-1.tmj": {
+            "expandedObjectLayers": [
+                8
+            ],
+            "scale": 0.95,
+            "selectedLayer": 6,
+            "viewCenter": {
+                "x": 338.9473684210526,
+                "y": 708.9473684210527
+            }
+        },
+        "platformer-level-1.tmj#kenny_tilemap_packed": {
+            "scaleInDock": 1
+        }
+    },
+    "last.imagePath": "/Users/anthonyrastellini/Desktop/CMPM 120/Platform Game/assets",
+    "map.height": 60,
+    "map.lastUsedFormat": "json",
+    "map.tileHeight": 18,
+    "map.tileWidth": 18,
+    "map.width": 40,
+    "openFiles": [
+    ],
+    "project": "Starter Platformer.tiled-project",
+    "property.type": "bool",
+    "recentFiles": [
+        "/Users/anthonyrastellini/Desktop/CMPM 120/StarterPlatformer/assets/platformer-level-1.tmj"
+    ],
+    "tileset.embedInMap": true,
+    "tileset.tileSize": {
+        "height": 18,
+        "width": 18
+    }
+}
